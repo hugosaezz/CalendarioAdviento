@@ -135,12 +135,19 @@
     const anoActual = ahora.getFullYear();
     const mesActual = ahora.getMonth(); // 0 = enero, 11 = diciembre
     const diaActual = ahora.getDate();
+    const horaActual = ahora.getHours();
+    const minutoActual = ahora.getMinutes();
 
     // Si ya pasó el año del calendario, todas permanecen abiertas como recuerdo
     if (anoActual > CONFIG_CALENDARIO.ano) return true;
 
-    // En diciembre del año configurado, se abre cada día al llegar su fecha
+    // En diciembre del año configurado:
+    // - Día 1: se abre a las 00:10 del 1 de diciembre
+    // - Días 2 a 24: se abren a las 00:00 (12 de la noche) de cada día
     if (anoActual === CONFIG_CALENDARIO.ano && mesActual === 11) {
+      if (dia === 1) {
+        return diaActual > 1 || (diaActual === 1 && (horaActual > 0 || minutoActual >= 10));
+      }
       return diaActual >= dia;
     }
 
@@ -223,7 +230,21 @@
       // Forzar reflow para poder repetir la animación si pulsa dos veces seguidas
       void botonEl.offsetWidth;
       botonEl.classList.add("sacudir");
-      mostrarToast(`Esta puerta se abre el ${dia} de diciembre.`);
+
+      if (dia === 1) {
+        const ahora = new Date();
+        const esHoyUno =
+          ahora.getFullYear() === CONFIG_CALENDARIO.ano &&
+          ahora.getMonth() === 11 &&
+          ahora.getDate() === 1;
+        mostrarToast(
+          esHoyUno
+            ? "Esta puerta se abre hoy a las 00:10."
+            : "Esta puerta se abre el 1 de diciembre a las 00:10."
+        );
+      } else {
+        mostrarToast(`Esta puerta se abre el ${dia} de diciembre.`);
+      }
       return;
     }
 

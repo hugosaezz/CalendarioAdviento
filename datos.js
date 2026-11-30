@@ -38,7 +38,7 @@ const CONFIG_CALENDARIO = {
   // - true: muestra un botón discreto abajo para abrir cualquier día al probarlo.
   // - false: oculta el botón (solo se abrirá cada día en su fecha real de diciembre).
   //   Truco: aunque esté en false, puedes abrirlo añadiendo ?prueba=1 a la dirección.
-  mostrarBotonPrueba: true,
+  mostrarBotonPrueba: false,
 };
 
 /**
