@@ -1,0 +1,9 @@
+# Archivos del sistema
+.DS_Store
+
+# Vídeo de referencia de TikTok
+Download.mp4
+
+# Originales de iPhone (ya convertidos a .jpg para que funcionen en todos los navegadores)
+imagenes/*.HEIC
+imagenes/*.heic

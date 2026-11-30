@@ -1,0 +1,7 @@
+Guarda aquí las fotos que quieras mostrar en cualquier día del calendario.
+Por ejemplo:
+  - dia1.jpg
+  - dia3.png
+
+Luego, en datos.js, escribe en el campo imagen de ese día:
+  imagen: "imagenes/dia1.jpg",

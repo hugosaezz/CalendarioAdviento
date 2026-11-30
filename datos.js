@@ -1,0 +1,306 @@
+/**
+ * =====================================================================
+ *  CALENDARIO DE ADVIENTO PERSONALIZADO — PLANTILLA EDITABLE
+ * =====================================================================
+ *
+ *  ¡Hola Hugo! Este es el ÚNICO archivo que necesitas editar para
+ *  personalizar todo el calendario para Lucía.
+ *
+ *  Cómo añadir fotos:
+ *   1. Guarda la foto en la carpeta "imagenes/" (por ejemplo: dia1.jpg)
+ *   2. Pon la ruta en el campo imagen: "imagenes/dia1.jpg"
+ *   3. Si un día no lleva foto, déjalo vacío: ""
+ *
+ *  Cuando termines de probarlo y vayas a enviárselo a Lucía:
+ *   - Cambia `mostrarBotonPrueba` a `false` (así no verá el botón de
+ *     modo prueba, aunque tú siempre podrás activarlo añadiendo
+ *     `?prueba=1` al final de la URL).
+ */
+
+const CONFIG_CALENDARIO = {
+  // Datos principales
+  destinataria: "Lucía",
+  remitente: "Hugo",
+  ano: 2026,
+
+  // Pantalla 1 (la puerta)
+  etiquetaPuerta: "DICIEMBRE HA LLEGADO",
+  tituloPuerta: "Huguito te espera dentro",
+  textoLlamar: "Llama para entrar",
+
+  // Pantalla 2 (cabecera del calendario)
+  etiquetaPara: "PARA",
+  mensajeBienvenida:
+    "Este diciembre, cada mañana tienes una sorpresa. 24 días en los que te recuerdo lo mucho que te quiero.",
+  firma: "Con cariño, Hugo",
+
+  // Modo de prueba:
+  // - true: muestra un botón discreto abajo para abrir cualquier día al probarlo.
+  // - false: oculta el botón (solo se abrirá cada día en su fecha real de diciembre).
+  //   Truco: aunque esté en false, puedes abrirlo añadiendo ?prueba=1 a la dirección.
+  mostrarBotonPrueba: true,
+};
+
+/**
+ * Contenido de las 24 puertas (del 1 al 24 de diciembre).
+ *
+ * Campos disponibles en cada día:
+ *  - dia:       Número del 1 al 24 (no cambiar)
+ *  - etiqueta:  Texto pequeño arriba del título (ej. "Día 1 · Carta", "Vale especial", "Recuerdo")
+ *  - titulo:    Título de la sorpresa
+ *  - mensaje:   Tu mensaje (puedes usar \n para saltos de línea)
+ *  - imagen:    (Opcional) Ruta a una foto, ej. "imagenes/dia1.jpg" o "" si no lleva
+ *  - vale:      (Opcional) Texto de un vale/cupón especial, o "" si no lleva
+ *  - enlace:    (Opcional) { texto: "Escuchar canción", url: "https://..." } o null
+ */
+const DIAS_CALENDARIO = [
+  {
+    dia: 1,
+    etiqueta: "1 de diciembre · Comienza la magia",
+    titulo: "Empieza nuestro diciembre",
+    mensaje:
+      "Bueno pequeña, te he hecho esto para que mi chica no se quede sin su calendario de adviento… y qué mejor calendario que uno hecho por y exclusivamente para ti.\n\nQuiero que cada mañana de diciembre empiece recordándote lo importante que eres para mí. Hasta Navidad, detrás de cada puerta te espera una pequeña sorpresa pensada solo para ti.",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 2,
+    etiqueta: "2 de diciembre · El primer recuerdo",
+    titulo: "Cómo empezó todo",
+    mensaje:
+      "Hoy me apetecía volver atrás y recordar el principio de todo.\n\nEsta es una de nuestras primeras fotos, donde de repente la loca de Lucia me dice que le haga una foto con ella en la pared porque le hacia mucha gracia, de aquellos paseos que parecían no tener fin, donde poco a poco me iba dando cuenta de lo maravillosa y gran persona que eres… y de la suerte que tenía de haberte encontrado.",
+    imagen: "imagenes/dia2.JPG",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 3,
+    etiqueta: "3 de diciembre · Vale de mimo",
+    titulo: "Hoy te toca dejarte cuidar",
+    mensaje:
+      "Siempre estás ahí cuidando de todos, y hoy quiero recordarte que también te toca a ti dejarte mimar.\n\nNo tienes que mover un dedo: solo elige el día, ponte cómoda y deja que yo me encargue de todo, porque te mereces el mundo entero, pequeña.",
+    imagen: "",
+    vale: "Vale por un desayuno en la cama o tu merienda favorita (con chocolate bien calentito), preparado y servido por mí",
+    enlace: null,
+  },
+  {
+    dia: 4,
+    etiqueta: "4 de diciembre · Canción",
+    titulo: "Mi primavera",
+    mensaje:
+      "La primavera siempre me recuerda a ti: a luz, a alegría y a esa sensación bonita de que todo florece cuando estás cerca. Por eso, cada vez que suena esta canción de Alejandro Astola me es imposible no pensar en ti:\n\n«Mi primavera, mi buena suerte,\nme queda media vida entera para quererte.\nCuando se acabe y nos reencarnemos,\nsaldré a buscarte en todas las siguientes hasta que te encuentre.»\n\nGracias por ser mi primavera todo el año. Dale al play y escúchala pensando en nosotros.",
+    imagen: "imagenes/dia4.jpg",
+    vale: "",
+    enlace: {
+      texto: "Escuchar «Mi primavera» en Spotify",
+      url: "https://open.spotify.com/album/2L173gStk1b63vyfNo3WGJ",
+    },
+  },
+  {
+    dia: 5,
+    etiqueta: "5 de diciembre · Pequeños detalles",
+    titulo: "5 cosas que adoro de ti",
+    mensaje:
+      "A veces ni te das cuenta de todas las cosas tuyas que me enamoran cada día:\n\n1. La alegría que llevas siempre dentro y cómo la contagias a los demás a pesar de todo.\n2. Esa sonrisa preciosa que se te dibuja cuando me miras.\n3. Cómo te emocionas con cada pequeño detalle, lo que me da todavía más ganas de sorprenderte día a día.\n4. La forma en la que esos ojos me miran y esos bracitos me abrazan como si no hubiera nada más en el mundo.\n5. El corazón tan enorme que tienes y lo fácil que haces que me sienta en casa con solo tenerte a mi lado.",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 6,
+    etiqueta: "6 de diciembre · Plan navideño",
+    titulo: "Luces de Navidad contigo",
+    mensaje:
+      "Diciembre se disfruta el doble cuando es de tu mano. Guárdate una tarde para este plan, porque ya lo tengo reservado para nosotros.",
+    imagen: "",
+    vale: "Vale por un paseo a ver las luces de Navidad de la mano y una cena donde tú elijas",
+    enlace: null,
+  },
+  {
+    dia: 7,
+    etiqueta: "7 de diciembre · Foto robada",
+    titulo: "Te pillé durmiendo",
+    mensaje:
+      "No podía faltar esta foto aquí. Tú durmiendo tan a gusto a mi lado (con espíritu navideño incluido) y yo aprovechando para inmortalizar el momento.\n\nSé que igual me matas por ponerla, pero es que hasta así, sin darte cuenta, me pareces preciosa y me sacas una sonrisa cada vez que la veo.",
+    imagen: "imagenes/dia7.jpg",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 8,
+    etiqueta: "8 de diciembre · Confesión",
+    titulo: "El día que lo supe",
+    mensaje:
+      "No sé si alguna vez te lo he contado exactamente así, pero hubo un momento concreto en el que me di cuenta de lo enamorado que estaba de ti.\n\n[Cuenta aquí ese momento exacto en el que supiste que era ella].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 9,
+    etiqueta: "9 de diciembre · Plan en casa",
+    titulo: "Noche de manta y peli",
+    mensaje:
+      "A veces el mejor plan del mundo es no salir de casa, estar pegados bajo la manta y olvidarnos de todo lo demás.",
+    imagen: "",
+    vale: "Vale por noche de cine en casa con palomitas y la película que tú elijas (sin quejarme)",
+    enlace: null,
+  },
+  {
+    dia: 10,
+    etiqueta: "10 de diciembre · Gracias",
+    titulo: "Lo que me enseñas sin darte cuenta",
+    mensaje:
+      "Quería darte las gracias por hacerme mejor persona cada día.\n\n[Escribe aquí algo que admiras de su forma de ser y cómo te ha ayudado o cambiado desde que estáis juntos].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 11,
+    etiqueta: "11 de diciembre · Mensaje secreto",
+    titulo: "Algo solo para tus oídos",
+    mensaje:
+      "Hoy no quería que solo me leyeras, quería que me escucharas. Dale al botón de abajo cuando estés tranquila.",
+    imagen: "",
+    vale: "",
+    enlace: {
+      texto: "Abrir mensaje secreto",
+      url: "https://drive.google.com/",
+    },
+  },
+  {
+    dia: 12,
+    etiqueta: "12 de diciembre · Mitad de camino",
+    titulo: "Ya vamos por la mitad",
+    mensaje:
+      "Ya has abierto 12 puertas, pero contigo siempre siento que lo mejor está por llegar.\n\nGracias por hacerme reír como nadie. [Si quieres, pon una foto vuestra riéndoos en imagenes/dia12.jpg].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 13,
+    etiqueta: "13 de diciembre · Vale anti-estrés",
+    titulo: "Para cuando estés cansada",
+    mensaje:
+      "Guarda este vale para el próximo día largo o pesado que tengas. En cuanto me lo enseñes, el mundo se para para ti.",
+    imagen: "",
+    vale: "Vale por un masaje largo de espalda y hombros sin límite de tiempo",
+    enlace: null,
+  },
+  {
+    dia: 14,
+    etiqueta: "14 de diciembre · Futuro juntos",
+    titulo: "Nuestra lista de deseos 2027",
+    mensaje:
+      "Me encanta imaginar todo lo que todavía nos queda por vivir juntos. Estas son algunas de las cosas que quiero hacer contigo el año que viene:\n\n• [Viaje o escapada soñada]\n• [Un plan especial que queráis probar]\n• [Algún sueño compartido]\n• Y seguir sumando momentos contigo cada día.",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 15,
+    etiqueta: "15 de diciembre · Recuerdo especial",
+    titulo: "Uno de nuestros mejores días",
+    mensaje:
+      "Si pudiera repetir un día entero contigo, seguro que sería este.\n\n[Recuerda aquí un viaje, escapada o anécdota divertida/tierna de ese día y añade la foto en imagenes/dia15.jpg].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 16,
+    etiqueta: "16 de diciembre · Desde el corazón",
+    titulo: "Por qué te elijo cada día",
+    mensaje:
+      "Si alguien me preguntara por qué te quiero tanto, le diría esto:\n\n• Porque a tu lado me siento en casa.\n• Porque haces que hasta los días grises merezcan la pena.\n• Porque me encanta cómo cuidas de la gente que quieres.\n• [Añade 1 o 2 frases muy tuyas].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 17,
+    etiqueta: "17 de diciembre · Sorpresa real",
+    titulo: "Hoy la sorpresa no está aquí…",
+    mensaje:
+      "Hoy la puerta tiene truco. Deja un segundo la pantalla y mira en:\n\n[Escribe aquí dónde le has escondido un detallito: debajo de la almohada, en el bolsillo del abrigo, en su bolso...]",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 18,
+    etiqueta: "18 de diciembre · Canción",
+    titulo: "Guárdame este baile",
+    mensaje:
+      "Pon esta canción un momento y cierra los ojos. La próxima vez que estemos juntos en el salón, me debes este baile.",
+    imagen: "",
+    vale: "",
+    enlace: {
+      texto: "Poner la canción",
+      url: "https://open.spotify.com/",
+    },
+  },
+  {
+    dia: 19,
+    etiqueta: "19 de diciembre · Nuestra rutina",
+    titulo: "Lo normal contigo es increíble",
+    mensaje:
+      "No hacen falta grandes viajes para saber lo afortunado que soy. Lo que más me gusta de nosotros son las cosas cotidianas: [ver series juntos, hablar antes de dormir, nuestras bromas internas...].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 20,
+    etiqueta: "20 de diciembre · Cita sorpresa",
+    titulo: "Tú solo déjate llevar",
+    mensaje:
+      "Esta vez no tienes que decidir ni organizar absolutamente nada. Yo elijo el sitio, la hora y el plan; tú solo tienes que ponerte guapa (aún más) y venir conmigo.",
+    imagen: "",
+    vale: "Vale por una cita sorpresa organizada 100% por mí",
+    enlace: null,
+  },
+  {
+    dia: 21,
+    etiqueta: "21 de diciembre · Mi foto del año",
+    titulo: "Lo que significas para mí",
+    mensaje:
+      "Si tuviera que resumir mi año en una sola imagen, sería esta.\n\n[Escribe aquí una frase bonita sobre lo que ha significado este año a su lado y añade vuestra mejor foto en imagenes/dia21.jpg].",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 22,
+    etiqueta: "22 de diciembre · Promesas",
+    titulo: "Mis promesas para ti",
+    mensaje:
+      "Antes de que acabe el año, quiero dejarte por escrito tres promesas:\n\n1. Seguir cuidándote y escuchándote siempre que lo necesites.\n2. No dejar nunca de intentar sacarte una sonrisa, incluso en los días difíciles.\n3. Seguir eligiéndote y demostrándote cada día cuánto te quiero.",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 23,
+    etiqueta: "23 de diciembre · Víspera de Nochebuena",
+    titulo: "Mañana es el gran día",
+    mensaje:
+      "Ya solo queda una puerta… la dorada.\n\nGracias por haber compartido conmigo estos 23 días (y todos los demás). Descansa mucho hoy, pequeña, que mañana llega la última sorpresa.",
+    imagen: "",
+    vale: "",
+    enlace: null,
+  },
+  {
+    dia: 24,
+    etiqueta: "24 de diciembre · EL GRAN DÍA",
+    titulo: "¡Feliz Navidad, Lucía!",
+    mensaje:
+      "Has llegado a la última puerta, pequeña.\n\n[Escribe aquí tu carta más especial de Nochebuena: cuánto la quieres, lo feliz que te hace pasar estas fechas a su lado y todo lo que deseas para vosotros. Puedes añadir vuestra foto más bonita en imagenes/dia24.jpg].\n\nTe quiero muchísimo.",
+    imagen: "",
+    vale: "Vale por tu gran sorpresa de Navidad (¡pregúntame por ella!)",
+    enlace: null,
+  },
+];

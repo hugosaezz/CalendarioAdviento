@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendario de Adviento · Lucía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Nieve de fondo -->
+  <canvas id="nieve" aria-hidden="true"></canvas>
+
+  <!-- PANTALLA 1: PUERTA DE ENTRADA -->
+  <section id="pantalla-puerta" class="pantalla pantalla-puerta activa" aria-label="Bienvenida">
+    <div class="puerta-contenido">
+      <p id="puerta-etiqueta" class="micro-etiqueta">DICIEMBRE HA LLEGADO</p>
+      <h1 id="puerta-titulo" class="puerta-titulo">Hugo te espera dentro</h1>
+
+      <div class="puerta-escena">
+        <button
+          id="boton-puerta"
+          class="puerta-arco-marco"
+          type="button"
+          aria-label="Abrir la puerta del calendario de adviento"
+        >
+          <!-- Resplandor cálido interior -->
+          <span class="puerta-interior" aria-hidden="true">
+            <span class="puerta-luz"></span>
+          </span>
+
+          <!-- Hoja de la puerta que gira en 3D -->
+          <span class="puerta-hoja" aria-hidden="true">
+            <span class="puerta-moldura"></span>
+
+            <!-- Corona navideña SVG -->
+            <svg class="puerta-corona" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Base de pino -->
+              <circle cx="60" cy="58" r="34" stroke="#2d6a4f" stroke-width="15" />
+              <circle cx="60" cy="58" r="34" stroke="#40916c" stroke-width="9" stroke-dasharray="6 5" />
+              <circle cx="60" cy="58" r="37" stroke="#1b4332" stroke-width="4" stroke-dasharray="4 7" />
+              <circle cx="60" cy="58" r="29" stroke="#52b788" stroke-width="3" stroke-dasharray="3 8" opacity="0.7" />
+              <!-- Bayas rojas -->
+              <circle cx="38" cy="34" r="3.2" fill="#e63946" />
+              <circle cx="82" cy="34" r="3.2" fill="#e63946" />
+              <circle cx="27" cy="60" r="3.2" fill="#e63946" />
+              <circle cx="93" cy="60" r="3.2" fill="#e63946" />
+              <circle cx="60" cy="24" r="3.5" fill="#e63946" />
+              <circle cx="43" cy="83" r="3" fill="#f4d35e" />
+              <circle cx="77" cy="83" r="3" fill="#f4d35e" />
+              <!-- Lazo rojo inferior -->
+              <path d="M60 90 L44 108 L52 106 L58 94 Z" fill="#c1121f" />
+              <path d="M60 90 L76 108 L68 106 L62 94 Z" fill="#c1121f" />
+              <ellipse cx="49" cy="88" rx="9" ry="5.5" transform="rotate(-18 49 88)" fill="#e63946" />
+              <ellipse cx="71" cy="88" rx="9" ry="5.5" transform="rotate(18 71 88)" fill="#e63946" />
+              <circle cx="60" cy="89" r="4.5" fill="#a4161a" />
+            </svg>
+
+            <!-- Placa con el nombre -->
+            <span class="puerta-placa">
+              <span id="puerta-nombre" class="puerta-nombre">Lucía</span>
+            </span>
+
+            <!-- Pomo dorado -->
+            <span class="puerta-pomo"></span>
+          </span>
+        </button>
+      </div>
+
+      <p id="puerta-subtexto" class="puerta-subtexto">Llama para entrar</p>
+    </div>
+  </section>
+
+  <!-- PANTALLA 2: CALENDARIO DE ADVIENTO -->
+  <main id="pantalla-calendario" class="pantalla pantalla-calendario" aria-hidden="true">
+    <header class="calendario-cabecera">
+      <p id="cal-etiqueta" class="micro-etiqueta">PARA</p>
+      <h1 id="cal-nombre" class="cal-nombre">Lucía</h1>
+      <p id="cal-mensaje" class="cal-mensaje"></p>
+      <p id="cal-firma" class="cal-firma"></p>
+    </header>
+
+    <section class="calendario-contenedor" aria-label="24 puertas de diciembre">
+      <div id="grid-puertas" class="bento-grid"></div>
+    </section>
+
+    <footer class="calendario-pie">
+      <button id="btn-volver-puerta" class="btn-sutil" type="button">
+        Volver a la puerta
+      </button>
+    </footer>
+  </main>
+
+  <!-- MODAL DE SORPRESA DIARIA -->
+  <dialog id="modal-dia" class="modal-dia" aria-labelledby="modal-titulo">
+    <div class="modal-caja">
+      <button id="modal-cerrar" class="modal-cerrar" type="button" aria-label="Cerrar">
+        &times;
+      </button>
+
+      <div class="modal-cabecera">
+        <span id="modal-numero" class="modal-numero">1</span>
+        <p id="modal-etiqueta" class="modal-etiqueta"></p>
+        <h2 id="modal-titulo" class="modal-titulo"></h2>
+      </div>
+
+      <div id="modal-imagen-wrap" class="modal-imagen-wrap" hidden>
+        <img id="modal-imagen" class="modal-imagen" src="" alt="" />
+      </div>
+
+      <div id="modal-mensaje" class="modal-mensaje"></div>
+
+      <div id="modal-vale" class="modal-vale" hidden>
+        <span class="modal-vale-etiqueta">VALE ESPECIAL</span>
+        <p id="modal-vale-texto" class="modal-vale-texto"></p>
+      </div>
+
+      <div id="modal-enlace-wrap" class="modal-enlace-wrap" hidden>
+        <a
+          id="modal-enlace"
+          class="modal-enlace-btn"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        ></a>
+      </div>
+
+      <p id="modal-firma" class="modal-firma"></p>
+    </div>
+  </dialog>
+
+  <!-- AVISO FLOTANTE (TOAST) PARA PUERTAS BLOQUEADAS -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- BARRA DISCRETA DE MODO PRUEBA -->
+  <aside id="barra-prueba" class="barra-prueba" hidden aria-label="Controles de modo prueba">
+    <button id="btn-toggle-prueba" class="prueba-pill" type="button" aria-pressed="false">
+      <span class="prueba-punto" aria-hidden="true"></span>
+      <span id="texto-toggle-prueba">Modo prueba: OFF</span>
+    </button>
+    <button id="btn-reset-abiertas" class="prueba-reset" type="button" title="Marcar todas como sin abrir">
+      Reiniciar abiertas
+    </button>
+  </aside>
+
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
