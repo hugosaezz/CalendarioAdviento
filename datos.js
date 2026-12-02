@@ -76,12 +76,12 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 3,
-    etiqueta: "3 de diciembre · Vale de mimo",
-    titulo: "Hoy te toca dejarte cuidar",
+    etiqueta: "3 de diciembre · Para ti, siempre",
+    titulo: "Por si hoy necesitas escucharlo",
     mensaje:
-      "Siempre estás ahí cuidando de todos, y hoy quiero recordarte que también te toca a ti dejarte mimar.\n\nNo tienes que mover un dedo: solo elige el día, ponte cómoda y deja que yo me encargue de todo, porque te mereces el mundo entero, pequeña.",
+      "A veces con las prisas del día a día se nos olvida decir en voz alta las cosas más importantes, así que hoy quería dejártelo escrito aquí para que puedas volver a leerlo siempre que lo necesites.\n\nEstoy increíblemente orgulloso de la mujer que eres: de tu fuerza, de cómo sigues adelante incluso cuando las cosas se ponen cuesta arriba y de la forma tan bonita que tienes de querer a los tuyos.\n\nNunca dudes de todo lo que vales, pequeña. Y pase lo que pase, en los días buenos y en los no tan buenos, aquí vas a tener siempre mi mano y un abrazo esperándote.",
     imagen: "",
-    vale: "Vale por un desayuno en la cama o tu merienda favorita (con chocolate bien calentito), preparado y servido por mí",
+    vale: "",
     enlace: null,
   },
   {
