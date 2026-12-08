@@ -129,22 +129,22 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 8,
-    etiqueta: "8 de diciembre · Confesión",
-    titulo: "El día que lo supe",
+    etiqueta: "8 de diciembre · Mi lugar favorito",
+    titulo: "Donde quiero estar siempre",
     mensaje:
-      "No sé si alguna vez te lo he contado exactamente así, pero hubo un momento concreto en el que me di cuenta de lo enamorado que estaba de ti.\n\n[Cuenta aquí ese momento exacto en el que supiste que era ella].",
+      "A veces la gente busca sitios increíbles para desconectar del mundo, pero yo descubrí hace tiempo que mi lugar favorito no es un sitio… eres tú.\n\nNo importa lo largo que haya sido el día ni el lío que tenga en la cabeza: basta con abrazarte un segundo o escuchar tu voz para que todo vuelva a estar en calma.\n\nGracias por ser mi paz y mi sitio seguro, pequeña.",
     imagen: "",
     vale: "",
     enlace: null,
   },
   {
     dia: 9,
-    etiqueta: "9 de diciembre · Plan en casa",
-    titulo: "Noche de manta y peli",
+    etiqueta: "9 de diciembre · Sin dudarlo",
+    titulo: "Te volvería a elegir mil veces",
     mensaje:
-      "A veces el mejor plan del mundo es no salir de casa, estar pegados bajo la manta y olvidarnos de todo lo demás.",
+      "Si hoy pudiera volver atrás al día en que nos conocimos, sabiendo todo lo que íbamos a vivir, cada risa, cada abrazo y cada momento juntos… no cambiaría absolutamente nada.\n\nTe volvería a elegir una y mil veces más, pequeña. Porque conocerte es, sin ninguna duda, lo mejor que me ha pasado.\n\nQue tengas un día precioso hoy. Acuérdate de que pienso en ti.",
     imagen: "",
-    vale: "Vale por noche de cine en casa con palomitas y la película que tú elijas (sin quejarme)",
+    vale: "",
     enlace: null,
   },
   {
