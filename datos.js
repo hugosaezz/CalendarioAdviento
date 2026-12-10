@@ -149,26 +149,23 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 10,
-    etiqueta: "10 de diciembre · Gracias",
-    titulo: "Lo que me enseñas sin darte cuenta",
+    etiqueta: "10 de diciembre · Comodín especial",
+    titulo: "Hoy mandas tú",
     mensaje:
-      "Quería darte las gracias por hacerme mejor persona cada día.\n\n[Escribe aquí algo que admiras de su forma de ser y cómo te ha ayudado o cambiado desde que estáis juntos].",
+      "Como ya llevamos 10 días de diciembre y te mereces un premio por ser la mejor novia del mundo, hoy te toca un comodín especial.\n\nDa igual si es un antojo de última hora, un plan improvisado o simplemente estar juntos sin hacer nada: en cuanto saques este vale, tus deseos son órdenes, pequeña.",
     imagen: "",
-    vale: "",
+    vale: "Vale comodín: elige el plan o el capricho que quieras y yo digo que sí sin rechistar",
     enlace: null,
   },
   {
     dia: 11,
-    etiqueta: "11 de diciembre · Mensaje secreto",
-    titulo: "Algo solo para tus oídos",
+    etiqueta: "11 de diciembre · Un secreto",
+    titulo: "Cuando me quedo mirándote",
     mensaje:
-      "Hoy no quería que solo me leyeras, quería que me escucharas. Dale al botón de abajo cuando estés tranquila.",
+      "Hay algo que hago mucho y no sé si te das cuenta: a veces, mientras estás hablando emocionada, riéndote o simplemente distraída con tus cosas, me quedo mirándote en silencio unos segundos.\n\nY siempre pienso lo mismo: qué suerte tan increíble he tenido de cruzarme contigo y poder compartir mi vida con alguien tan bonita por dentro y por fuera.\n\nTe quiero más de lo que imaginas, pequeña.",
     imagen: "",
     vale: "",
-    enlace: {
-      texto: "Abrir mensaje secreto",
-      url: "https://drive.google.com/",
-    },
+    enlace: null,
   },
   {
     dia: 12,
