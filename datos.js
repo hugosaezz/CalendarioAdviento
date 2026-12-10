@@ -159,10 +159,10 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 11,
-    etiqueta: "11 de diciembre · Un secreto",
-    titulo: "Cuando me quedo mirándote",
+    etiqueta: "11 de diciembre · Reto del día",
+    titulo: "Misión de hoy",
     mensaje:
-      "Hay algo que hago mucho y no sé si te das cuenta: a veces, mientras estás hablando emocionada, riéndote o simplemente distraída con tus cosas, me quedo mirándote en silencio unos segundos.\n\nY siempre pienso lo mismo: qué suerte tan increíble he tenido de cruzarme contigo y poder compartir mi vida con alguien tan bonita por dentro y por fuera.\n\nTe quiero más de lo que imaginas, pequeña.",
+      "Hoy no te toca leer un texto largo, te toca una pequeña misión para los dos:\n\n1. Cuando nos veamos hoy, me debes un abrazo de mínimo 10 segundos sin soltarnos.\n2. Tienes que decirme una cosa que te apetezca hacer conmigo antes de que acabe el año.\n3. A cambio, yo te debo un beso enorme y el próximo café o capricho que se te antoje.\n\n¿Aceptas el reto, pequeña?",
     imagen: "",
     vale: "",
     enlace: null,
