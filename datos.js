@@ -170,9 +170,9 @@ const DIAS_CALENDARIO = [
   {
     dia: 12,
     etiqueta: "12 de diciembre · Mitad de camino",
-    titulo: "Ya vamos por la mitad",
+    titulo: "12 momentos contigo que no cambio por nada",
     mensaje:
-      "Ya has abierto 12 puertas, pero contigo siempre siento que lo mejor está por llegar.\n\nGracias por hacerme reír como nadie. [Si quieres, pon una foto vuestra riéndoos en imagenes/dia12.jpg].",
+      "Ya llegamos a la mitad del calendario, así que hoy tocan 12 pequeños momentos a tu lado que me hacen el más feliz del mundo:\n\n1. Cuando nos reímos tanto de una tontería que casi ni podemos hablar.\n2. El primer abrazo después de un día sin vernos.\n3. Quedarnos hablando hasta tarde sin mirar el reloj.\n4. Ir de tu mano paseando sin ninguna prisa.\n5. Ver cómo se te ilumina la cara cuando algo te hace ilusión.\n6. Estar pegados sin hacer nada y sentir que no falta absolutamente nada.\n7. Esas noches de peli y manta en las que el tiempo pasa volando.\n8. Esas miradas cómplices en las que nos entendemos sin decir ni una palabra.\n9. Cualquier plan improvisado que acaba siendo el mejor del día.\n10. Escuchar tu voz cuando tengo un mal día y notar que todo mejora.\n11. Imaginar viajes y futuros juntos contigo.\n12. Y, sobre todo, saber que aún nos quedan mil momentos más por vivir.\n\nGracias por esta primera mitad de diciembre… y por cada día a tu lado, pequeña.",
     imagen: "",
     vale: "",
     enlace: null,
