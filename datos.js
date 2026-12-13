@@ -179,12 +179,12 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 13,
-    etiqueta: "13 de diciembre · Vale anti-estrés",
-    titulo: "Para cuando estés cansada",
+    etiqueta: "13 de diciembre · Para hablar hoy",
+    titulo: "3 preguntas para ti",
     mensaje:
-      "Guarda este vale para el próximo día largo o pesado que tengas. En cuanto me lo enseñes, el mundo se para para ti.",
+      "Hoy no te toca solo leer… ¡te toca responder! Piénsalas un segundo y me las dices luego cuando nos veamos (o por mensaje):\n\n1. ¿Cuál ha sido tu momento favorito nuestro de este año?\n2. Si mañana mismo nos pudiéramos escapar juntos a cualquier sitio, ¿dónde me llevarías?\n3. ¿Qué canción suena y te hace pensar en nosotros al instante?\n\nPrometo responderte yo también a las tres, mi niña.",
     imagen: "",
-    vale: "Vale por un masaje largo de espalda y hombros sin límite de tiempo",
+    vale: "",
     enlace: null,
   },
   {
