@@ -189,12 +189,12 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 14,
-    etiqueta: "14 de diciembre · Futuro juntos",
-    titulo: "Nuestra lista de deseos 2027",
+    etiqueta: "14 de diciembre · ¡A por la semana!",
+    titulo: "Un lunes más bonito contigo",
     mensaje:
-      "Me encanta imaginar todo lo que todavía nos queda por vivir juntos. Estas son algunas de las cosas que quiero hacer contigo el año que viene:\n\n• [Viaje o escapada soñada]\n• [Un plan especial que queráis probar]\n• [Algún sueño compartido]\n• Y seguir sumando momentos contigo cada día.",
+      "Sé que los lunes siempre cuestan un poquito más, así que quería ser el primero en darte un chute de energía nada más empezar la semana.\n\nSolo quedan 10 días para Nochebuena, mi niña, y pase lo que pase esta semana acuérdate de que puedes con todo y de que yo siempre estoy aquí animándote.\n\nSonríe, que te queda preciosa, y a comerte el lunes.",
     imagen: "",
-    vale: "",
+    vale: "Vale por desconectar conmigo hoy (o cuando tú quieras) y olvidarnos del estrés un buen rato",
     enlace: null,
   },
   {
