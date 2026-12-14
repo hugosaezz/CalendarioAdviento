@@ -199,10 +199,10 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 15,
-    etiqueta: "15 de diciembre · Recuerdo especial",
-    titulo: "Uno de nuestros mejores días",
+    etiqueta: "15 de diciembre · Mi mejor regalo",
+    titulo: "No necesito pedir nada esta Navidad",
     mensaje:
-      "Si pudiera repetir un día entero contigo, seguro que sería este.\n\n[Recuerda aquí un viaje, escapada o anécdota divertida/tierna de ese día y añade la foto en imagenes/dia15.jpg].",
+      "Todo el mundo anda estos días pensando qué pedir por Navidad, haciendo listas y buscando el regalo perfecto.\n\nYo hace tiempo que no necesito pedir nada, mi niña. Porque el mejor regalo que me podía traer la vida ya lo tengo conmigo, me abraza, me hace reír y me alegra los días con solo existir.\n\nGracias por ser lo más bonito que tengo.",
     imagen: "",
     vale: "",
     enlace: null,
