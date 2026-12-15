@@ -209,12 +209,12 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 16,
-    etiqueta: "16 de diciembre · Desde el corazón",
-    titulo: "Por qué te elijo cada día",
+    etiqueta: "16 de diciembre · Nuestro pacto",
+    titulo: "Un trato entre tú y yo",
     mensaje:
-      "Si alguien me preguntara por qué te quiero tanto, le diría esto:\n\n• Porque a tu lado me siento en casa.\n• Porque haces que hasta los días grises merezcan la pena.\n• Porque me encanta cómo cuidas de la gente que quieres.\n• [Añade 1 o 2 frases muy tuyas].",
+      "Quedan 8 días para Nochebuena y hoy quiero proponerte un trato muy serio, mi niña:\n\nTú prometes no olvidarte nunca de lo increíble que eres (ni siquiera en los días en los que estés más cansada), y yo prometo recordártelo siempre que haga falta con un abrazo fuerte y un beso.\n\nY si aceptas el trato, viene con extra incluido abajo.",
     imagen: "",
-    vale: "",
+    vale: "Vale por una merienda o cena de tu antojo favorito esta semana, paga Huguito",
     enlace: null,
   },
   {
