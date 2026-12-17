@@ -219,10 +219,10 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 17,
-    etiqueta: "17 de diciembre · Sorpresa real",
-    titulo: "Hoy la sorpresa no está aquí…",
+    etiqueta: "17 de diciembre · ¡Solo queda una semana!",
+    titulo: "7 días para Nochebuena",
     mensaje:
-      "Hoy la puerta tiene truco. Deja un segundo la pantalla y mira en:\n\n[Escribe aquí dónde le has escondido un detallito: debajo de la almohada, en el bolsillo del abrigo, en su bolso...]",
+      "Hoy queda exactamente una semana para Nochebuena, mi niña, y me hace muchísima ilusión estar viviendo esta cuenta atrás contigo.\n\nA veces me paro a pensar en lo rápido que pasa el tiempo, pero contigo siento que cada día suma algo bonito: una risa, una charla, un abrazo que lo arregla todo.\n\nQue tengas un jueves precioso. Ya queda nada para Navidad… y para la puerta dorada.",
     imagen: "",
     vale: "",
     enlace: null,
