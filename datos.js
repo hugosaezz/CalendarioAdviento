@@ -229,16 +229,13 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 18,
-    etiqueta: "18 de diciembre · Canción",
-    titulo: "Guárdame este baile",
+    etiqueta: "18 de diciembre · Último empujón",
+    titulo: "Lo orgulloso que estoy de ti",
     mensaje:
-      "Pon esta canción un momento y cierra los ojos. La próxima vez que estemos juntos en el salón, me debes este baile.",
+      "Hoy quería aprovechar esta puerta para recordarte algo muy importante, mi niña: estoy increíblemente orgulloso de ti.\n\nSé lo duro que le estás dando y todas las horas de esfuerzo que llevas encima, pero ya no te queda absolutamente nada para acabar estos exámenes. Un último empujón y por fin vas a poder respirar tranquila y disfrutar de la Navidad como te mereces.\n\nAdmiro muchísimo tu constancia, tu fuerza y cómo eres capaz de sacarlo todo adelante sin perder nunca esa luz tan bonita que tienes. Eres mucho más capaz de lo que a veces crees, y yo no tengo ninguna duda de que te los vas a comer con patatas.\n\nEn cuanto termines, nos toca celebrarlo por todo lo alto y descansar juntos. Muchísimo ánimo hoy… te quiero muchísimo y siempre estoy aquí para ti.",
     imagen: "",
     vale: "",
-    enlace: {
-      texto: "Poner la canción",
-      url: "https://open.spotify.com/",
-    },
+    enlace: null,
   },
   {
     dia: 19,
