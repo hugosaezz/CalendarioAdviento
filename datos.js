@@ -239,10 +239,10 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 19,
-    etiqueta: "19 de diciembre · Nuestra rutina",
-    titulo: "Lo normal contigo es increíble",
+    etiqueta: "19 de diciembre · Mirando adelante",
+    titulo: "Todo lo que nos queda por vivir",
     mensaje:
-      "No hacen falta grandes viajes para saber lo afortunado que soy. Lo que más me gusta de nosotros son las cosas cotidianas: [ver series juntos, hablar antes de dormir, nuestras bromas internas...].",
+      "Ya solo quedan 5 días para Navidad, mi niña, y cuanto más se acerca el final del año más me emociona pensar en todo lo que nos queda por delante.\n\nMe ilusiona muchísimo imaginar todos los viajes, las risas, las cenas improvisadas, los días tranquilos y las locuras que todavía tenemos que vivir juntos.\n\nNo sé qué nos traerá el año que viene, pero mientras sea de tu mano sé que va a ser increíble. Disfruta mucho de este sábado… te quiero muchísimo.",
     imagen: "",
     vale: "",
     enlace: null,
