@@ -249,12 +249,12 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 20,
-    etiqueta: "20 de diciembre · Cita sorpresa",
-    titulo: "Tú solo déjate llevar",
+    etiqueta: "20 de diciembre · Cuenta atrás",
+    titulo: "20 días contigo",
     mensaje:
-      "Esta vez no tienes que decidir ni organizar absolutamente nada. Yo elijo el sitio, la hora y el plan; tú solo tienes que ponerte guapa (aún más) y venir conmigo.",
+      "Ya hemos abierto 20 puertas juntos, mi niña, y si te soy sincero, lo más bonito de todo este calendario no ha sido prepararlo… ha sido imaginar tu carita cada mañana al abrirlo.\n\nSolo quedan 4 días para Nochebuena y me hace feliz saber que, aunque el calendario se acabe el 24, a nosotros todavía nos quedan infinitos días por delante para seguir sorprendiéndonos.\n\nDisfruta mucho de este domingo… te quiero con locura.",
     imagen: "",
-    vale: "Vale por una cita sorpresa organizada 100% por mí",
+    vale: "",
     enlace: null,
   },
   {
