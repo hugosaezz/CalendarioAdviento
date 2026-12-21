@@ -259,10 +259,10 @@ const DIAS_CALENDARIO = [
   },
   {
     dia: 21,
-    etiqueta: "21 de diciembre · Mi foto del año",
-    titulo: "Lo que significas para mí",
+    etiqueta: "21 de diciembre · ¡Último examen!",
+    titulo: "¡Enhorabuena, mi niña!",
     mensaje:
-      "Si tuviera que resumir mi año en una sola imagen, sería esta.\n\n[Escribe aquí una frase bonita sobre lo que ha significado este año a su lado y añade vuestra mejor foto en imagenes/dia21.jpg].",
+      "¡Por fin llegó el último examen antes de Navidad, mi niña!\n\nAntes incluso de que entres a hacerlo, quería darte la enhorabuena por todo el curro que te has pegado estas semanas y por todos los exámenes que ya te has quitado de encima. Solo yo sé las horas que le has echado, el esfuerzo, el cansancio y las ganas que le has puesto.\n\nPase lo que pase hoy, quiero que tengas clarísimo que estoy orgullosísimo de ti y de cómo has luchado hasta el final. Eres una persona increíblemente capaz, con una fuerza y una cabeza admirables, y no tengo ni la más mínima duda de que vas a conseguir absolutamente todo lo que te propongas en la vida.\n\nSal ahí tranquila, confía en ti como yo confío en ti, y a por este último antes de las fiestas. ¡Por fin toca desconectar un poquito y disfrutar de la Navidad como te mereces! Te quiero muchísimo.",
     imagen: "",
     vale: "",
     enlace: null,
