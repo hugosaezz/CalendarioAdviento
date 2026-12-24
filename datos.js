@@ -290,11 +290,11 @@ const DIAS_CALENDARIO = [
   {
     dia: 24,
     etiqueta: "24 de diciembre · EL GRAN DÍA",
-    titulo: "¡Feliz Navidad, Lucía!",
+    titulo: "¡Feliz Navidad, mi niña!",
     mensaje:
-      "Has llegado a la última puerta, pequeña.\n\n[Escribe aquí tu carta más especial de Nochebuena: cuánto la quieres, lo feliz que te hace pasar estas fechas a su lado y todo lo que deseas para vosotros. Puedes añadir vuestra foto más bonita en imagenes/dia24.jpg].\n\nTe quiero muchísimo.",
+      "Por fin has abierto la puerta dorada, mi niña.\n\nHace 24 días empecé este calendario con una sola idea en la cabeza: que cada mañana de diciembre te despertaras sabiendo lo muchísimo que significas para mí. Y ahora que llegamos al final, me doy cuenta de que ni 24 puertas ni mil bastarían para contarte todo lo que siento por ti.\n\nGracias por este año tan bonito a tu lado. Gracias por cada paseo sin fin, por tu alegría contagiosa, por cómo te emocionas con los pequeños detalles, por esos abrazos en los que se para el mundo y por enseñarme cada día lo increíble que es querer y sentirse querido así.\n\nEstoy orgullosísimo de la mujer que eres, de tu fuerza y de tu corazón enorme. Me hace la persona más feliz del mundo poder celebrar esta Navidad contigo, y solo le pido al año que viene seguir sumando momentos, viajes, risas y noches de peli y manta siempre de tu mano.\n\nFelices fiestas, mi niña. Eres mi primavera en pleno invierno y el mejor regalo que me ha dado la vida.\n\nTe quiero muchísimo, hoy y siempre.",
     imagen: "",
-    vale: "Vale por tu gran sorpresa de Navidad (¡pregúntame por ella!)",
+    vale: "Vale por un abrazo enorme de Nochebuena, mil besos… y por toda una vida de Navidades juntos",
     enlace: null,
   },
 ];
